@@ -1,0 +1,88 @@
+body {
+    background-color: #B0B0B0;
+    font-family: Arial;
+    color: #1F3A93;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 20px;
+}
+
+h1, h2, h3 {
+    font-family: Helvetica;
+    color: #27AE60;
+    margin-bottom: 10px;
+}
+
+h1 { font-size: 30px; }
+h2 { font-size: 24px; }
+h3 { font-size: 20px; }
+
+a {
+    color: #E74C3C;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #27AE60;
+}
+
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+img {
+    display: block;
+    margin-bottom: 20px;
+}
+
+.container {
+    width: 700px;
+    margin: 40px auto;
+}
+
+/* Cartes blanches */
+.card-white {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+
+.img-circle {
+    border-radius: 50%;
+    width: 130px;
+    border: 3px solid #27AE60;
+}
+
+.img-shadowed {
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+.btn {
+    display: inline-block;
+    background-color: #E74C3C;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: #27AE60;
+}
+
+.list-inline {
+    list-style: none;
+    padding-left: 0;
+}
+
+.list-inline > li {
+    display: inline;
+    padding: 0 20px;
+}
+body {
+    text-align: center;
+}
